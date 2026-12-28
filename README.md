@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Mr. Anshul Shende: Java Developer, Full-Stack Developer, Creative Technologist. MCA, CGPA 7.9.">
+<img src="./assets/hero.png" width="100%" alt="Mr. Anshul Shende: Java Developer, Full-Stack Developer, Creative Technologist. MCA, CGPA 7.9.">
  
 <p align="center">
   <a href="https://github.com/AnshulShende07"><img src="https://img.shields.io/badge/GitHub-AnshulShende07-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"></a>
