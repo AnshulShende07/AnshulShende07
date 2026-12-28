@@ -1,50 +1,46 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/anshul-hero-mobile.svg">
-  <img src="./assets/anshul-hero.svg" width="100%" alt="Mr. Anshul Shende: Java Developer, Full-Stack Developer, Creative Technologist">
-</picture>
+<img src="./assets/hero.svg" width="100%" alt="Mr. Anshul Shende: Java Developer, Full-Stack Developer, Creative Technologist. MCA, CGPA 7.9.">
  
-## Hello, I'm Anshul
+<p align="center">
+  <a href="https://github.com/AnshulShende07"><img src="https://img.shields.io/badge/GitHub-AnshulShende07-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"></a>
+  <a href="https://www.linkedin.com/in/anshulshende07"><img src="https://img.shields.io/badge/LinkedIn-anshulshende07-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3" alt="LinkedIn profile"></a>
+  <a href="mailto:anshulshende11@gmail.com"><img src="https://img.shields.io/badge/Email-anshulshende11@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email Anshul"></a>
+</p>
  
-I'm an MCA graduate from Pune and an entry-level Java developer. I work with Core Java, Spring Boot, Spring Security, Hibernate/JPA, REST APIs and MySQL, and I've built web projects in both Java and Python. I'm looking for a Java developer role where I can write clean, secure, maintainable code with a collaborative team.
+<img src="./assets/title-about.svg" width="100%" alt="About">
  
-[LinkedIn](https://www.linkedin.com/in/anshulshende07) · [Email](mailto:anshulshende11@gmail.com) · [GitHub](https://github.com/AnshulShende07)
+<img src="./assets/about.svg" width="100%" alt="Java backend and full-stack developer. MCA 2023 to 2025, BCA 2019 to 2022. Seeking an entry-level Java developer role.">
  
-## Education and certifications
+<img src="./assets/title-recognition.svg" width="100%" alt="Credentials">
  
-- **Master of Computer Applications**, ASM's IBMR College, Pune (2023 to 2025), CGPA 7.9
-- **Bachelor of Computer Applications**, Dr. Ambedkar College, Nagpur (2019 to 2022)
-- **Machine Learning with Python (ML0101EN)**, IBM via Cognitive Class (September 2026). [Verify certificate](https://courses.cognitiveclass.ai/certificates/06513a33fef04ac784899b428a1c74e7)
-- **Full Stack Developer Certification**, Naresh IT Technologies, Hyderabad (July 2022 to March 2023)
+<img src="./assets/recognition.svg" width="100%" alt="MCA from ASM's IBMR College, Pune, CGPA 7.9. IBM Machine Learning with Python. Naresh IT Full Stack Developer course.">
  
-## Selected projects
+<p align="center"><a href="https://courses.cognitiveclass.ai/certificates/06513a33fef04ac784899b428a1c74e7">Verify the IBM certificate</a></p>
  
-### [GovTender Portal](https://github.com/AnshulShende07/GovTenderPortal)
-A tender management system where an administrator publishes tenders and reviews bids, and vendors browse tenders and submit bids.<br>
-`Python` `Django` `SQLite` `Bootstrap`
+<img src="./assets/title-work.svg" width="100%" alt="Selected work">
  
-### Agriculture Web Portal
-An academic project with farmer, seller and admin roles, session-based login, and CRUD for crops, tools, equipment and fertiliser listings. Built with MVC and deployed on Apache Tomcat.<br>
-`Java` `JDBC` `JSP` `MySQL` `HTML` `CSS`
+<a href="https://github.com/AnshulShende07/GovTenderPortal"><img src="./assets/project-govtender.svg" width="100%" alt="GovTender Portal: Django tender management for administrators and vendors."></a>
  
-### Number Plate Recognition System
-Logs vehicle entry and exit by reading number plates with Tesseract OCR, stores records in MongoDB and runs in Docker.<br>
-`Python` `JavaScript` `MongoDB` `Docker`
+<p align="center"><a href="https://github.com/AnshulShende07/GovTenderPortal"><img src="https://img.shields.io/badge/Repository-GovTender_Portal-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GovTender Portal repository"></a></p>
  
-## Skills
+<img src="./assets/project-agriculture.svg" width="100%" alt="Agriculture Web Portal: Java, JSP and MySQL with farmer, seller and admin roles.">
  
-| Area | Technologies |
-| --- | --- |
-| Java and backend | Core Java (OOP, Collections, Multithreading, File I/O), JDBC, JSP, Servlets, MVC |
-| Spring and APIs | Spring Boot, Spring MVC, Spring Core, Spring Security, Hibernate/JPA, REST APIs |
-| Frontend | HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap |
-| Databases | MySQL; working knowledge of SQLite, MongoDB and Oracle |
-| Tools | Git, GitHub, Maven, Jira, Apache Tomcat, IntelliJ IDEA, Eclipse, VS Code |
-| Basics | Docker, Apache Kafka, PHP |
-| Also | Python, NumPy, Pandas |
+<img src="./assets/project-plates.svg" width="100%" alt="Number Plate Recognition: Python, Tesseract OCR, MongoDB and Docker.">
  
-## Contributions
+<img src="./assets/title-toolkit.svg" width="100%" alt="Toolkit">
  
-<img src="./assets/heatmap.svg" width="100%" alt="Anshul's GitHub contribution calendar for the last 12 months">
+<img src="./assets/toolkit.svg" width="100%" alt="Java, Spring Boot, Spring Security, Hibernate/JPA, REST APIs, React.js, JavaScript, HTML, CSS, Bootstrap, MySQL, SQLite, MongoDB, Oracle, Git, Maven, Jira, Docker, Kafka, Tomcat, Python, PHP.">
  
-<img src="./assets/footer.svg" width="100%" alt="">
+<img src="./assets/title-commits.svg" width="100%" alt="Commit log">
+ 
+<img src="./assets/heatmap.svg" width="100%" alt="Animated snake moving over Anshul's public GitHub contribution calendar.">
+ 
+<img src="./assets/title-connect.svg" width="100%" alt="Connect">
+ 
+<p align="center">
+  <a href="https://github.com/AnshulShende07"><img src="https://img.shields.io/badge/GitHub-AnshulShende07-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"></a>
+  <a href="https://www.linkedin.com/in/anshulshende07"><img src="https://img.shields.io/badge/LinkedIn-anshulshende07-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3" alt="LinkedIn profile"></a>
+  <a href="mailto:anshulshende11@gmail.com"><img src="https://img.shields.io/badge/Email-anshulshende11@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email Anshul"></a>
+</p>
+ 
+<img src="./assets/footer.svg" width="100%" alt="Anshul Shende, Java and full-stack developer.">
  
