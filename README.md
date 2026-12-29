@@ -15,7 +15,7 @@
 <img src="./assets/recognition.svg" width="100%" alt="MCA from ASM's IBMR College, Pune, CGPA 7.9. IBM Machine Learning with Python. Naresh IT Full Stack Developer course.">
  
 <p align="center"><a href="https://courses.cognitiveclass.ai/certificates/06513a33fef04ac784899b428a1c74e7">Verify the IBM certificate</a></p>
- 
+<p align="center"><a href="https://drive.google.com/file/d/1W6hj-UdN6bAKWadynlPEIdEJh7JhNAY8/view?usp=drivesdk">Verify the Full Stack Java certificate</a></p>
 <img src="./assets/title-work.svg" width="100%" alt="Selected work">
  
 <a href="https://github.com/AnshulShende07/GovTenderPortal"><img src="./assets/project-govtender.svg" width="100%" alt="GovTender Portal: Django tender management for administrators and vendors."></a>
